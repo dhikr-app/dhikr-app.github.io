@@ -12,7 +12,7 @@ const ARCH = 'M40 560V230C40 150 110 120 150 100C180 85 196 60 200 22C204 60 220
 const ARCH_IN = 'M58 560V236C58 165 120 138 158 118C186 103 198 82 200 52C202 82 214 103 242 118C280 138 342 165 342 236V560';
 
 export function Tasbih() {
-  const { t, lang, num } = useLang();
+  const { t, lang, num, rtl } = useLang();
   const [phrase, setPhrase] = useState(0);
   const [count, setCount] = useState(12);
   const timer = useRef(0);
@@ -71,9 +71,19 @@ export function Tasbih() {
           <text x="200" y="268" textAnchor="middle" fontFamily="Amiri, serif" fontSize="30" fill="#E8D4A2" direction="rtl">
             {done ? 'لَا إِلَٰهَ إِلَّا ٱللَّهُ' : PHRASES[phrase][0]}
           </text>
-          <text x="200" y="318" textAnchor="middle" fontFamily="Cormorant Garamond, serif" fontSize="44" fontWeight="600" fill="#F3F0E6">
-            {done ? num(99) : `${num(count)} / ${num(N)}`}
-          </text>
+          {/* compteur en trois morceaux placés à la main : l'algorithme bidirectionnel des navigateurs
+              (Safari surtout) déplace sinon les nombres en arabe. En arabe, le compte est à droite. */}
+          <g fontFamily="Cormorant Garamond, serif" fontSize="44" fontWeight="600" fill="#F3F0E6" textAnchor="middle" direction="ltr" style={{ unicodeBidi: 'isolate' }}>
+            {done ? (
+              <text x="200" y="318">{num(99)}</text>
+            ) : (
+              <>
+                <text x={rtl ? 240 : 160} y="318">{num(count)}</text>
+                <text x="200" y="318" fill="#C9A96E">/</text>
+                <text x={rtl ? 160 : 240} y="318">{num(N)}</text>
+              </>
+            )}
+          </g>
           <text x="200" y="344" textAnchor="middle" fontFamily="Manrope, sans-serif" fontSize="12" fontWeight="700" fill="#C9A96E" letterSpacing=".5">
             {sub}
           </text>
