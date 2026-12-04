@@ -75,7 +75,7 @@ export function Home() {
             <Reveal className="panel" delay={0.14}>
               <h3><Icon name="shield" /><span>{t.priv_title}</span></h3>
               <Ticks items={t.priv} />
-              <a className="more" href="/privacy.html">{t.priv_link}</a>
+              <a className="more" href="privacy.html">{t.priv_link}</a>
             </Reveal>
           </div>
         </section>
@@ -83,7 +83,7 @@ export function Home() {
         <section className="cta band" id="download">
           <div className="lattice" />
           <Reveal className="wrap" style={{ position: 'relative' }}>
-            <img className="big" src="/img/logo.png" alt="Dhikr" />
+            <img className="big" src="img/logo.png" alt="Dhikr" />
             <h2>{t.cta_title}</h2>
             <p>{t.cta_text}</p>
             <Stores />
