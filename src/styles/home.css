@@ -29,7 +29,7 @@
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .feat{padding:24px 22px;border-radius:24px;background:linear-gradient(160deg,rgba(28,44,36,.9),rgba(14,22,18,.9));border:1px solid var(--line)}
 .medal{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px;background:radial-gradient(circle at 35% 30%,#3aa57a,var(--pri) 55%,#1d5e44);box-shadow:0 0 0 1px rgba(232,212,162,.35),0 10px 24px -10px rgba(46,139,101,.9)}
-.medal svg{width:28px;height:28px;color:var(--goldl)}
+.medal svg{width:30px;height:30px;color:var(--goldl)}
 .feat h3{font-size:24px}
 [dir=rtl] .feat h3{font-size:19px}
 .feat p{margin-top:8px;color:var(--ink2);font-size:15px}

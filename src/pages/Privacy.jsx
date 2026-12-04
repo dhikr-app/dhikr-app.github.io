@@ -28,7 +28,7 @@ export function Privacy() {
             <h1>{t.p_title}</h1>
             <p className="meta">{t.p_meta}</p>
             <div className="brief">
-              {[['local', 'shield', 'b1'], ['', 'download', 'b2'], ['none', 'x', 'b3']].map(([cls, icon, k]) => (
+              {[['local', 'shield', 'b1'], ['', 'globe', 'b2'], ['none', 'none', 'b3']].map(([cls, icon, k]) => (
                 <div className={`box ${cls}`} key={k}>
                   <h2><Icon name={icon} /><span>{t[`${k}_t`]}</span></h2>
                   <ul>{t[k].map((x) => <li key={x}>{x}</li>)}</ul>

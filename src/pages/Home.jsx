@@ -6,10 +6,10 @@ import { DayCycle } from '../components/DayCycle.jsx';
 import { Reveal } from '../components/Reveal.jsx';
 import { Icon } from '../components/Icon.jsx';
 
-const FEATURES = [['sparkles', 'f1'], ['tasbih', 'f2'], ['sunrise', 'f3'], ['book-open', 'f4'], ['compass', 'f5'], ['scroll-text', 'f6'], ['chart-column', 'f7'], ['languages', 'f8']];
+const FEATURES = [['mihrab', 'f1'], ['tasbih', 'f2'], ['dua', 'f3'], ['mushaf', 'f4'], ['qibla', 'f5'], ['scroll', 'f6'], ['stats', 'f7'], ['langs', 'f8']];
 
 const Ticks = ({ items }) => (
-  <ul className="ticks">{items.map((x) => <li key={x}><Icon name="check" /><span>{x}</span></li>)}</ul>
+  <ul className="ticks">{items.map((x) => <li key={x}><Icon name="tick" /><span>{x}</span></li>)}</ul>
 );
 
 export function Home() {
@@ -69,7 +69,7 @@ export function Home() {
         <section className="trust band" id="trust">
           <div className="wrap cols">
             <Reveal className="panel">
-              <h3><Icon name="scroll-text" /><span>{t.src_title}</span></h3>
+              <h3><Icon name="scroll" /><span>{t.src_title}</span></h3>
               <Ticks items={t.src} />
             </Reveal>
             <Reveal className="panel" delay={0.14}>

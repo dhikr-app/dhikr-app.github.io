@@ -35,5 +35,8 @@ Les chemins sont relatifs (`base: './'`) : le site fonctionne à n'importe quell
   Custom domain, puis chez le registraire quatre enregistrements A vers 185.199.108.153, 185.199.109.153,
   185.199.110.153, 185.199.111.153, et `www` en CNAME vers `<utilisateur>.github.io`.
 
-Phosphor (MIT, `src/icons/PHOSPHOR_LICENSE.txt`). Polices Google Fonts sous licence SIL OFL.
+## Licences
+
+Icônes dessinées pour le site (`src/icons/`, style inspiré de l'art islamique). Logos Google Play et Apple : marques de
+leurs sociétés, utilisés uniquement pour renvoyer vers les fiches de l'application. Polices Google Fonts sous licence SIL OFL.
 Texte coranique : Tanzil.

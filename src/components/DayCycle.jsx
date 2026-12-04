@@ -4,11 +4,11 @@ import { Icon } from './Icon.jsx';
 
 // [clé, nom arabe, icône 1, icône 2]
 const DAY = [
-  ['fajr', 'الفجر', 'sunrise', 'book-open'],
-  ['dhuhr', 'الظهر', 'tasbih', 'bell'],
-  ['asr', 'العصر', 'scroll-text', 'graduation-cap'],
-  ['maghrib', 'المغرب', 'moon', 'sparkles'],
-  ['isha', 'العشاء', 'bed', 'chart-column'],
+  ['fajr', 'الفجر', 'sunrise', 'mushaf'],
+  ['dhuhr', 'الظهر', 'tasbih', 'lantern'],
+  ['asr', 'العصر', 'scroll', 'quiz'],
+  ['maghrib', 'المغرب', 'sunset', 'mihrab'],
+  ['isha', 'العشاء', 'night', 'stats'],
 ];
 // position du soleil sur l'arc (0 = lever, 1 = coucher ; au-delà, sous l'horizon) et de la lune (x, y en fractions, opacité)
 const SUN_F = { fajr: 0.03, dhuhr: 0.5, asr: 0.71, maghrib: 0.96, isha: 1.14 };
