@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import { useLang } from '../i18n/index.jsx';
 import { Header, Footer } from '../components/Layout.jsx';
 import { Stores } from '../components/Stores.jsx';
@@ -12,6 +13,42 @@ const Ticks = ({ items }) => (
   <ul className="ticks">{items.map((x) => <li key={x}><Icon name="tick" /><span>{x}</span></li>)}</ul>
 );
 
+// Sur ordinateur : une grille. Sur mobile (voir home.css) : un carrousel que l'on fait glisser, avec des points.
+function Carousel({ children }) {
+  const ref = useRef(null);
+  const [active, setActive] = useState(0);
+  const count = children.length;
+
+  useEffect(() => {
+    const el = ref.current;
+    const onScroll = () => {
+      const card = el.firstElementChild;
+      if (!card) return;
+      const step = card.getBoundingClientRect().width + parseFloat(getComputedStyle(el).columnGap || 0);
+      setActive(Math.min(count - 1, Math.round(Math.abs(el.scrollLeft) / step)));
+    };
+    el.addEventListener('scroll', onScroll, { passive: true });
+    return () => el.removeEventListener('scroll', onScroll);
+  }, [count]);
+
+  // nouvelle langue (et peut-être nouveau sens de lecture) : retour à la première carte
+  const { lang } = useLang();
+  useEffect(() => { ref.current.scrollLeft = 0; setActive(0); }, [lang]);
+
+  const goTo = (i) => ref.current.children[i]?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+
+  return (
+    <>
+      <div className="grid" ref={ref}>{children}</div>
+      <div className="dots" aria-hidden="true">
+        {Array.from({ length: count }, (_, i) => (
+          <button key={i} type="button" tabIndex={-1} className={i === active ? 'on' : undefined} onClick={() => goTo(i)} />
+        ))}
+      </div>
+    </>
+  );
+}
+
 export function Home() {
   const { t } = useLang();
   return (
@@ -21,15 +58,17 @@ export function Home() {
         <section className="hero band">
           <div className="lattice" />
           <div className="wrap">
-            <Reveal>
+            <Reveal className="hero-text">
               <div className="ar-line" lang="ar" dir="rtl">أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ</div>
               {/* hero_title contient une balise <em> rédigée par nous */}
               <h1 dangerouslySetInnerHTML={{ __html: t.hero_title }} />
               <p className="lead">{t.hero_text}</p>
-              <Stores />
             </Reveal>
             <Reveal className="stage" delay={0.18}>
               <Tasbih />
+            </Reveal>
+            <Reveal className="hero-stores" delay={0.1}>
+              <Stores />
             </Reveal>
           </div>
         </section>
@@ -47,7 +86,7 @@ export function Home() {
         <section className="band" id="features">
           <div className="wrap">
             <Reveal className="head"><h2>{t.feat_title}</h2><p>{t.feat_text}</p></Reveal>
-            <div className="grid">
+            <Carousel>
               {FEATURES.map(([icon, k], i) => (
                 <Reveal as="article" className="feat" key={k} delay={0.08 * (i % 4)}>
                   <div className="medal"><Icon name={icon} /></div>
@@ -55,7 +94,7 @@ export function Home() {
                   <p>{t[`${k}_d`]}</p>
                 </Reveal>
               ))}
-            </div>
+            </Carousel>
           </div>
         </section>
 

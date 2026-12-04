@@ -44,7 +44,22 @@ footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--i
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
 footer nav{margin:0;gap:18px}
 footer nav a{font-size:13.5px}
-@media(max-width:860px){header nav{display:none}}
-@media(max-width:600px){.bar{gap:12px}.wordmark i,.wordmark span{display:none}.wordmark b{font-size:24px;letter-spacing:.12em}.langs button{min-width:34px}.store{flex:1 1 200px}}
+.menu-btn{all:unset;cursor:pointer;display:none;width:40px;height:40px;border-radius:12px;border:1px solid var(--line);place-content:center;gap:4px;flex:none}
+.menu-btn i{display:block;width:18px;height:2px;border-radius:2px;background:var(--goldl);transition:transform .3s,opacity .3s}
+.menu-btn[aria-expanded=true] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-btn[aria-expanded=true] i:nth-child(2){opacity:0}
+.menu-btn[aria-expanded=true] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.menu-btn:focus-visible{outline:2px solid var(--goldl);outline-offset:2px}
+.menu{display:none}
+@media(max-width:860px){
+  .bar>nav{display:none}
+  .langs{margin-inline-start:auto!important}
+  .menu-btn{display:grid}
+  .menu.open{display:grid;padding:6px max(5vw,16px) 16px;border-top:1px solid var(--line);animation:drop .3s cubic-bezier(.2,.7,.2,1)}
+  .menu a{padding:13px 4px;border-bottom:1px solid rgba(201,169,110,.12);text-decoration:none;font-weight:700;font-size:17px;color:var(--ink)}
+  .menu a:last-child{border:0;color:var(--goldl)}
+}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(max-width:600px){.bar{gap:10px;padding-block:10px}.brand img{width:32px;height:32px}.langs button{height:30px}.stores{flex-wrap:nowrap;gap:10px;margin-top:22px}.store{flex:1 1 0;min-height:52px;padding:8px 12px;gap:9px;border-radius:14px}.store svg{width:22px;height:22px}.store small{font-size:10.5px}.store b{font-size:16px;white-space:nowrap}.wordmark i,.wordmark span{display:none}.wordmark b{font-size:24px;letter-spacing:.12em}.langs button{min-width:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.store{transition:none}}
 .ic{display:contents}
