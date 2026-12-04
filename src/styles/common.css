@@ -24,10 +24,18 @@ footer .wordmark span{font-size:18px}
 nav{display:flex;gap:22px;margin-inline-start:auto;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--ink2);font-weight:600;font-size:15px}
 nav a:hover,nav a[aria-current]{color:var(--goldl)}
-.langs{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin-inline-start:auto}
+.langs{--w:40px;--dir:1;position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:var(--w);padding:3px;border-radius:999px;margin-inline-start:auto;
+  background:linear-gradient(180deg,rgba(8,16,13,.9),rgba(21,34,28,.9));border:1px solid rgba(201,169,110,.32);box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 6px 18px -10px #000}
+[dir=rtl] .langs{--dir:-1}
 nav+.langs{margin-inline-start:0}
-.langs button{all:unset;cursor:pointer;min-width:38px;height:34px;display:grid;place-items:center;border-radius:999px;font:700 13px Manrope,sans-serif;color:var(--ink2)}
-.langs button[aria-pressed=true]{background:linear-gradient(135deg,var(--goldl),var(--gold));color:#1A1408}
+.langs .thumb{position:absolute;top:3px;bottom:3px;inset-inline-start:3px;width:var(--w);border-radius:999px;
+  background:linear-gradient(135deg,#F6E7BF,var(--goldl) 40%,var(--gold));box-shadow:0 4px 12px -4px rgba(201,169,110,.8),inset 0 1px 0 rgba(255,255,255,.6);
+  transform:translateX(calc(var(--i) * var(--w) * var(--dir)));transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.langs button{all:unset;position:relative;z-index:1;cursor:pointer;height:34px;display:grid;place-items:center;border-radius:999px;font:800 12.5px Manrope,sans-serif;letter-spacing:.06em;color:var(--ink2);transition:color .3s}
+.langs button.ar{font:700 19px/1 Amiri,serif;letter-spacing:0;padding-bottom:3px}
+.langs button:hover{color:var(--goldl)}
+.langs button[aria-pressed=true]{color:#1A1408}
+.langs.in-menu{display:none}
 .langs button:focus-visible,.store:focus-visible,a:focus-visible{outline:2px solid var(--goldl);outline-offset:3px}
 .stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .store{display:flex;align-items:center;gap:12px;min-height:58px;padding:9px 20px 9px 16px;border-radius:16px;text-decoration:none;background:#050807;border:1px solid rgba(232,212,162,.45);box-shadow:0 10px 30px -12px rgba(0,0,0,.8);transition:transform .2s,border-color .2s}
@@ -57,9 +65,11 @@ footer nav a{font-size:13.5px}
   .menu-btn{display:grid}
   .menu.open{display:grid;padding:6px max(5vw,16px) 16px;border-top:1px solid var(--line);animation:drop .3s cubic-bezier(.2,.7,.2,1)}
   .menu a{padding:13px 4px;border-bottom:1px solid rgba(201,169,110,.12);text-decoration:none;font-weight:700;font-size:17px;color:var(--ink)}
-  .menu a:last-child{border:0;color:var(--goldl)}
+  .menu a:last-of-type{border:0;color:var(--goldl)}
 }
 @keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
-@media(max-width:600px){.bar{gap:10px;padding-block:10px}.brand img{width:32px;height:32px}.langs button{height:30px}.stores{flex-wrap:nowrap;gap:10px;margin-top:22px}.store{flex:1 1 0;min-height:52px;padding:8px 12px;gap:9px;border-radius:14px}.store svg{width:22px;height:22px}.store small{font-size:10.5px}.store b{font-size:16px;white-space:nowrap}.wordmark i,.wordmark span{display:none}.wordmark b{font-size:24px;letter-spacing:.12em}.langs button{min-width:34px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.store{transition:none}}
+@media(max-width:600px){.bar{gap:10px;padding-block:10px}.brand{gap:9px}.brand img{width:32px;height:32px}.langs{--w:34px}.langs button{height:30px}.stores{flex-wrap:nowrap;gap:10px;margin-top:22px}.store{flex:1 1 0;min-height:52px;padding:8px 12px;gap:9px;border-radius:14px}.store svg{width:22px;height:22px}.store small{font-size:10.5px}.store b{font-size:16px;white-space:nowrap}.wordmark{gap:7px}.wordmark b{font-size:21px;letter-spacing:.12em}.wordmark i{height:18px}.wordmark span{font-size:18px}}
+/* très petits écrans : la langue passe dans le menu pour garder « DHIKR | ذِكْر » entier */
+@media(max-width:400px){.langs.in-bar{display:none}.menu-btn{margin-inline-start:auto}.menu.open .langs.in-menu{display:grid;justify-self:start;margin:14px 0 2px!important;--w:52px}.menu .langs.in-menu button{height:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.store,.langs .thumb{transition:none}}
 .ic{display:contents}
