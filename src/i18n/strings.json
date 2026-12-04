@@ -1,0 +1,605 @@
+{
+ "fr": {
+  "nav_features": "Fonctionnalités",
+  "nav_day": "Une journée",
+  "nav_privacy": "Confidentialité",
+  "nav_download": "Télécharger",
+  "soon": "Bientôt sur",
+  "get": "Disponible sur",
+  "toast": "L'application n'est pas encore publiée : ce lien s'activera à sa sortie.",
+  "foot_1": "© 2026 Dhikr. Texte coranique : Tanzil. Polices sous licence SIL OFL, icônes Phosphor (MIT).",
+  "hero_title": "Votre compagnon de <em>dhikr</em>, de Coran et de prière",
+  "hero_text": "Tasbih, adhkar sourcés, Coran avec traduction et récitation, heures de prière et qibla, histoires des prophètes. Sans compte, sans publicité, sans pistage.",
+  "t_hint": "Touchez le chapelet pour compter",
+  "t_reset": "Recommencer",
+  "t_done": "Tasbih accompli · Muslim 597",
+  "t_src": "Après la prière · Muslim 597",
+  "verse_tr": "« Ceux qui ont cru, et dont les cœurs se tranquillisent à l’évocation d’Allah. N’est-ce point par l’évocation d’Allah que se tranquillisent les cœurs ? »",
+  "verse_ref": "Coran 13:28 · traduction Hamidullah",
+  "feat_title": "Tout pour votre pratique quotidienne",
+  "feat_text": "Une application sobre et soignée, en français, en anglais et en arabe.",
+  "f1_t": "Dhikr immersif",
+  "f1_d": "Un parcours en 3D : chaque saut réussi compte une répétition, jusqu’au jardin final.",
+  "f2_t": "Tasbih",
+  "f2_d": "Un toucher, une répétition, avec vibration douce et objectifs de 33, 99, 100 ou plus.",
+  "f3_t": "Adhkar",
+  "f3_d": "Matin, soir, après la prière, avant de dormir : chaque invocation avec sa source.",
+  "f4_t": "Le Coran",
+  "f4_d": "Texte intégral en écriture uthmanie, traduction française ou anglaise et récitation audio.",
+  "f5_t": "Prière et qibla",
+  "f5_d": "Heures de prière selon votre ville, rappels et boussole vers la qibla.",
+  "f6_t": "Histoires des prophètes",
+  "f6_d": "15 récits complets, d’Adam au Prophète Muḥammad ﷺ, chapitre par chapitre et sourcés.",
+  "f7_t": "Statistiques privées",
+  "f7_d": "Vos séries et votre progression, visibles par vous seul.",
+  "f8_t": "Trois langues",
+  "f8_d": "Français, anglais et arabe, avec une mise en page de droite à gauche soignée.",
+  "d_title": "Une journée avec Dhikr",
+  "d_text": "Au fil des cinq prières, l’application vous accompagne sans vous distraire. Touchez une prière pour voir.",
+  "fajr": "Fajr",
+  "fajr_w": "À l’aube",
+  "fajr_d": "Commencez la journée par les adhkar du matin, puis reprenez la lecture du Coran là où vous vous étiez arrêté.",
+  "fajr_c": [
+   "Adhkar du matin",
+   "Reprise de lecture"
+  ],
+  "dhuhr": "Dhuhr",
+  "dhuhr_w": "À la mi-journée",
+  "dhuhr_d": "Un rappel discret à l’heure de la prière, puis le tasbih : 33, 33, 33, d’un simple toucher.",
+  "dhuhr_c": [
+   "Tasbih 33 · 33 · 33",
+   "Rappel de prière"
+  ],
+  "asr": "ʿAṣr",
+  "asr_w": "L’après-midi",
+  "asr_d": "Une pause pour lire un chapitre de l’histoire d’un prophète, avec ses sources, ou tester vos connaissances.",
+  "asr_c": [
+   "Histoires des prophètes",
+   "Quiz sourcés"
+  ],
+  "maghrib": "Maghrib",
+  "maghrib_w": "Au coucher du soleil",
+  "maghrib_d": "Les adhkar du soir, et un dhikr immersif en 3D pour clore la journée dans le calme.",
+  "maghrib_c": [
+   "Adhkar du soir",
+   "Dhikr immersif"
+  ],
+  "isha": "ʿIshāʾ",
+  "isha_w": "À la nuit",
+  "isha_d": "Les adhkar avant de dormir, et un regard sur votre journée : des statistiques que vous seul voyez.",
+  "isha_c": [
+   "Adhkar du coucher",
+   "Statistiques privées"
+  ],
+  "src_title": "Des sources citées",
+  "src": [
+   "Texte coranique Tanzil, intégré à l’application et lisible hors ligne.",
+   "Chaque invocation et chaque hadith indique sa référence : Bukhārī, Muslim, Abū Dāwūd, Tirmidhī…",
+   "Les histoires des prophètes distinguent Coran, hadiths authentiques et récits des historiens.",
+   "Le contenu religieux est en cours de relecture par une personne qualifiée."
+  ],
+  "priv_title": "Votre vie privée",
+  "priv": [
+   "Aucun compte, aucune publicité, aucun outil de mesure d’audience.",
+   "Vos compteurs et statistiques restent sur votre téléphone.",
+   "La position approximative ne sert qu’aux heures de prière et à la qibla ; vous pouvez aussi choisir une ville.",
+   "Pas de classement ni de comparaison avec les autres : le dhikr reste entre vous et Allah."
+  ],
+  "priv_link": "Lire la politique de confidentialité",
+  "cta_title": "Téléchargez Dhikr",
+  "cta_text": "Gratuite, en français, en anglais et en arabe, pour Android et iPhone.",
+  "p_title": "Politique de confidentialité",
+  "p_meta": "Application Dhikr · Dernière mise à jour : 4 décembre 2026",
+  "b1_t": "Reste sur votre téléphone",
+  "b1": [
+   "Compteurs, sessions et objectifs",
+   "Marque-pages, favoris et progression de lecture",
+   "Préférences, ville et position approximative"
+  ],
+  "b2_t": "Passe par internet",
+  "b2": [
+   "Traductions du Coran, à la demande",
+   "Récitations audio, à la demande",
+   "Aucune donnée personnelle envoyée"
+  ],
+  "b3_t": "N’existe pas",
+  "b3": [
+   "Compte ou inscription",
+   "Publicité, pistage, mesure d’audience",
+   "Vente ou partage de données"
+  ],
+  "contact_missing": "Adresse de contact : à compléter avant publication.",
+  "s": [
+   [
+    "Qui sommes-nous",
+    [
+     "Cette politique s’applique à l’application mobile <strong>Dhikr</strong> (Android et iOS) et à ce site. L’application est conçue pour fonctionner sans collecter de données personnelles : l’éditeur ne reçoit ni ne conserve aucune information vous concernant.",
+     "{contact}"
+    ]
+   ],
+   [
+    "Données conservées sur votre appareil",
+    [
+     "Pour fonctionner, l’application enregistre <strong>uniquement dans la mémoire privée de votre téléphone</strong> :",
+     [
+      "vos compteurs de dhikr, sessions, objectifs et statistiques ;",
+      "vos marque-pages, favoris, progression de lecture du Coran et récits lus ;",
+      "vos préférences : langue, thème, taille du texte, ville ou position choisie, réglages des rappels."
+     ],
+     "Ces données ne sont jamais envoyées à l’éditeur ni à un tiers."
+    ]
+   ],
+   [
+    "Localisation",
+    [
+     "Si vous l’autorisez, l’application lit votre <strong>position approximative</strong>, une seule fois à votre demande, pour calculer <strong>sur l’appareil</strong> les heures de prière et la direction de la qibla. Elle n’est jamais transmise.",
+     "Vous pouvez refuser cette autorisation et choisir une ville dans la liste. Vous pouvez aussi la retirer à tout moment dans les réglages de votre téléphone."
+    ]
+   ],
+   [
+    "Connexions à internet",
+    [
+     "L’application se connecte à internet seulement pour télécharger, à votre demande, les <strong>traductions du Coran</strong> (service <code>api.alquran.cloud</code>) et les <strong>récitations audio</strong> (service <code>cdn.islamic.network</code>). Ces contenus sont ensuite gardés en cache sur l’appareil.",
+     "Comme pour toute connexion, ces services reçoivent des informations techniques nécessaires à la transmission (adresse IP, type d’appareil). L’application ne leur envoie aucun identifiant ni aucune donnée vous concernant. Ces services ont leurs propres règles de confidentialité.",
+     "Le texte arabe du Coran (Tanzil), les invocations, les récits et la scène 3D sont intégrés à l’application et fonctionnent hors ligne."
+    ]
+   ],
+   [
+    "Notifications, boussole et vibrations",
+    [
+     "Les rappels de prière sont programmés <strong>localement</strong> par votre téléphone ; vous pouvez les désactiver dans l’application ou dans les réglages du système. La boussole (qibla) et les vibrations utilisent les capteurs de l’appareil sans rien enregistrer ni transmettre."
+    ]
+   ],
+   [
+    "Export et partage",
+    [
+     "La fonction « Exporter mes données » crée un fichier sur votre téléphone et ouvre le menu de partage du système. Rien n’est envoyé sans votre action : c’est vous qui choisissez si et à qui vous l’envoyez."
+    ]
+   ],
+   [
+    "Ce que l’application ne fait pas",
+    [
+     [
+      "pas de compte ni d’inscription ;",
+      "pas de publicité ;",
+      "pas d’outil de mesure d’audience, de suivi ou de rapport de plantage envoyé à des tiers ;",
+      "pas de vente, de location ni de partage de données ;",
+      "pas de classement ni de comparaison entre utilisateurs."
+     ]
+    ]
+   ],
+   [
+    "Vos droits et votre contrôle",
+    [
+     "Vos données étant uniquement sur votre appareil, vous en gardez le contrôle complet :",
+     [
+      "<strong>Profil › Paramètres › Exporter mes données</strong> pour en obtenir une copie ;",
+      "<strong>Profil › Paramètres › Supprimer mes données</strong> pour tout effacer ;",
+      "la désinstallation de l’application supprime également toutes ses données."
+     ],
+     "L’éditeur ne détenant aucune donnée vous concernant, il n’a rien à vous communiquer, rectifier ou supprimer de son côté. Vous pouvez néanmoins le contacter pour toute question, et saisir l’autorité de protection des données de votre pays."
+    ]
+   ],
+   [
+    "Enfants",
+    [
+     "L’application peut être utilisée par tous. Elle ne collecte aucune donnée personnelle, y compris auprès des enfants."
+    ]
+   ],
+   [
+    "Sécurité",
+    [
+     "Les données sont stockées dans l’espace privé de l’application, auquel les autres applications n’ont pas accès. Protégez votre téléphone par un code ou une empreinte pour les préserver."
+    ]
+   ],
+   [
+    "Modifications",
+    [
+     "Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date de mise à jour. Toute évolution qui impliquerait une collecte de données vous serait présentée dans l’application avant de s’appliquer."
+    ]
+   ]
+  ]
+ },
+ "en": {
+  "nav_features": "Features",
+  "nav_day": "A day",
+  "nav_privacy": "Privacy",
+  "nav_download": "Download",
+  "soon": "Coming soon to",
+  "get": "Get it on",
+  "toast": "The app is not published yet: this link will work at launch.",
+  "foot_1": "© 2026 Dhikr. Quran text: Tanzil. Fonts under SIL OFL, Phosphor icons (MIT).",
+  "hero_title": "Your companion for <em>dhikr</em>, Quran and prayer",
+  "hero_text": "Tasbih, sourced adhkar, the Quran with translation and recitation, prayer times and qibla, stories of the prophets. No account, no ads, no tracking.",
+  "t_hint": "Tap the beads to count",
+  "t_reset": "Start over",
+  "t_done": "Tasbih complete · Muslim 597",
+  "t_src": "After prayer · Muslim 597",
+  "verse_tr": "“Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.”",
+  "verse_ref": "Quran 13:28 · Sahih International",
+  "feat_title": "Everything for your daily practice",
+  "feat_text": "A calm, carefully made app in English, French and Arabic.",
+  "f1_t": "Immersive dhikr",
+  "f1_d": "A 3D path: each successful jump counts one repetition, all the way to the final garden.",
+  "f2_t": "Tasbih",
+  "f2_d": "One tap, one repetition, with gentle haptics and goals of 33, 99, 100 or more.",
+  "f3_t": "Adhkar",
+  "f3_d": "Morning, evening, after prayer, before sleep: every supplication with its source.",
+  "f4_t": "The Quran",
+  "f4_d": "Full Uthmani text, English or French translation and audio recitation.",
+  "f5_t": "Prayer & qibla",
+  "f5_d": "Prayer times for your city, reminders and a compass to the qibla.",
+  "f6_t": "Stories of the prophets",
+  "f6_d": "15 complete stories, from Adam to the Prophet Muḥammad ﷺ, chapter by chapter with sources.",
+  "f7_t": "Private stats",
+  "f7_d": "Your streaks and progress, seen by you alone.",
+  "f8_t": "Three languages",
+  "f8_d": "English, French and Arabic, with careful right-to-left layout.",
+  "d_title": "A day with Dhikr",
+  "d_text": "Through the five prayers, the app keeps you company without distracting you. Tap a prayer to see.",
+  "fajr": "Fajr",
+  "fajr_w": "At dawn",
+  "fajr_d": "Start the day with the morning adhkar, then pick up your Quran reading where you left off.",
+  "fajr_c": [
+   "Morning adhkar",
+   "Resume reading"
+  ],
+  "dhuhr": "Dhuhr",
+  "dhuhr_w": "At midday",
+  "dhuhr_d": "A quiet reminder at prayer time, then the tasbih: 33, 33, 33, with a simple tap.",
+  "dhuhr_c": [
+   "Tasbih 33 · 33 · 33",
+   "Prayer reminder"
+  ],
+  "asr": "ʿAṣr",
+  "asr_w": "In the afternoon",
+  "asr_d": "A pause to read a chapter of a prophet’s story, with its sources, or test what you know.",
+  "asr_c": [
+   "Stories of the prophets",
+   "Sourced quizzes"
+  ],
+  "maghrib": "Maghrib",
+  "maghrib_w": "At sunset",
+  "maghrib_d": "The evening adhkar, and an immersive 3D dhikr to close the day in calm.",
+  "maghrib_c": [
+   "Evening adhkar",
+   "Immersive dhikr"
+  ],
+  "isha": "ʿIshāʾ",
+  "isha_w": "At night",
+  "isha_d": "Adhkar before sleep, and a look back at your day: statistics only you can see.",
+  "isha_c": [
+   "Bedtime adhkar",
+   "Private statistics"
+  ],
+  "src_title": "Sources, cited",
+  "src": [
+   "Tanzil Quran text, built into the app and readable offline.",
+   "Every supplication and hadith gives its reference: Bukhārī, Muslim, Abū Dāwūd, Tirmidhī…",
+   "The stories of the prophets separate Quran, authentic hadith and historians’ accounts.",
+   "Religious content is being reviewed by a qualified person."
+  ],
+  "priv_title": "Your privacy",
+  "priv": [
+   "No account, no ads, no analytics.",
+   "Your counters and statistics stay on your phone.",
+   "Approximate location is used only for prayer times and qibla; you can also pick a city.",
+   "No leaderboards, no comparison with others: dhikr stays between you and Allah."
+  ],
+  "priv_link": "Read the privacy policy",
+  "cta_title": "Download Dhikr",
+  "cta_text": "Free, in English, French and Arabic, for Android and iPhone.",
+  "p_title": "Privacy policy",
+  "p_meta": "Dhikr app · Last updated: 4 December 2026",
+  "b1_t": "Stays on your phone",
+  "b1": [
+   "Counters, sessions and goals",
+   "Bookmarks, favourites and reading progress",
+   "Preferences, city and approximate location"
+  ],
+  "b2_t": "Goes over the internet",
+  "b2": [
+   "Quran translations, on request",
+   "Audio recitations, on request",
+   "No personal data sent"
+  ],
+  "b3_t": "Does not exist",
+  "b3": [
+   "Accounts or sign-up",
+   "Ads, tracking, analytics",
+   "Selling or sharing data"
+  ],
+  "contact_missing": "Contact address: to be completed before release.",
+  "s": [
+   [
+    "Who we are",
+    [
+     "This policy applies to the <strong>Dhikr</strong> mobile app (Android and iOS) and to this website. The app is designed to work without collecting personal data: the publisher receives and keeps no information about you.",
+     "{contact}"
+    ]
+   ],
+   [
+    "Data kept on your device",
+    [
+     "To work, the app stores <strong>only in your phone’s private storage</strong>:",
+     [
+      "your dhikr counters, sessions, goals and statistics;",
+      "your bookmarks, favourites, Quran reading progress and stories read;",
+      "your preferences: language, theme, text size, chosen city or location, reminder settings."
+     ],
+     "This data is never sent to the publisher or to any third party."
+    ]
+   ],
+   [
+    "Location",
+    [
+     "If you allow it, the app reads your <strong>approximate location</strong>, once and at your request, to compute prayer times and the qibla direction <strong>on the device</strong>. It is never transmitted.",
+     "You can refuse this permission and pick a city from the list instead, and withdraw it at any time in your phone’s settings."
+    ]
+   ],
+   [
+    "Internet connections",
+    [
+     "The app connects to the internet only to download, at your request, <strong>Quran translations</strong> (<code>api.alquran.cloud</code>) and <strong>audio recitations</strong> (<code>cdn.islamic.network</code>). This content is then cached on the device.",
+     "As with any connection, these services receive the technical information needed for transmission (IP address, device type). The app sends them no identifier and no data about you. These services have their own privacy rules.",
+     "The Arabic Quran text (Tanzil), supplications, stories and the 3D scene are built into the app and work offline."
+    ]
+   ],
+   [
+    "Notifications, compass and vibration",
+    [
+     "Prayer reminders are scheduled <strong>locally</strong> by your phone; you can turn them off in the app or in system settings. The compass (qibla) and vibration use the device’s sensors without storing or sending anything."
+    ]
+   ],
+   [
+    "Export and sharing",
+    [
+     "“Export my data” creates a file on your phone and opens the system share menu. Nothing is sent without your action: you choose whether, and to whom, you send it."
+    ]
+   ],
+   [
+    "What the app does not do",
+    [
+     [
+      "no account or sign-up;",
+      "no advertising;",
+      "no analytics, tracking or crash reports sent to third parties;",
+      "no selling, renting or sharing of data;",
+      "no leaderboards or comparison between users."
+     ]
+    ]
+   ],
+   [
+    "Your rights and control",
+    [
+     "Since your data lives only on your device, you keep full control:",
+     [
+      "<strong>Profile › Settings › Export my data</strong> to get a copy;",
+      "<strong>Profile › Settings › Delete my data</strong> to erase everything;",
+      "uninstalling the app also deletes all its data."
+     ],
+     "As the publisher holds no data about you, there is nothing to provide, correct or delete on its side. You can still contact it with any question, and contact your country’s data protection authority."
+    ]
+   ],
+   [
+    "Children",
+    [
+     "The app can be used by everyone. It collects no personal data, including from children."
+    ]
+   ],
+   [
+    "Security",
+    [
+     "Data is stored in the app’s private storage, which other apps cannot access. Protect your phone with a passcode or fingerprint to keep it safe."
+    ]
+   ],
+   [
+    "Changes",
+    [
+     "If this policy changes, the new version will be published on this page with its update date. Any change that would involve collecting data would be presented to you in the app before it applies."
+    ]
+   ]
+  ]
+ },
+ "ar": {
+  "nav_features": "المزايا",
+  "nav_day": "يومك",
+  "nav_privacy": "الخصوصية",
+  "nav_download": "التحميل",
+  "soon": "قريبًا على",
+  "get": "متوفر على",
+  "toast": "التطبيق لم يُنشر بعد، وسيعمل هذا الرابط عند إطلاقه.",
+  "foot_1": "© ٢٠٢٦ ذكر. نص القرآن: Tanzil. الخطوط برخصة SIL OFL، والأيقونات Phosphor (MIT).",
+  "hero_title": "رفيقك في <em>الذكر</em> والقرآن والصلاة",
+  "hero_text": "السبحة، والأذكار بمصادرها، والقرآن مع الترجمة والتلاوة، ومواقيت الصلاة والقبلة، وقصص الأنبياء. بلا حساب ولا إعلانات ولا تتبّع.",
+  "t_hint": "المس السبحة لتعدّ",
+  "t_reset": "من جديد",
+  "t_done": "تمّ التسبيح · مسلم ٥٩٧",
+  "t_src": "دبر الصلاة · مسلم ٥٩٧",
+  "verse_tr": "",
+  "verse_ref": "سورة الرعد، الآية ٢٨",
+  "feat_title": "كل ما تحتاجه لعبادتك اليومية",
+  "feat_text": "تطبيق هادئ متقن، بالعربية والفرنسية والإنجليزية.",
+  "f1_t": "ذكر تفاعلي",
+  "f1_d": "مسار ثلاثي الأبعاد: كل قفزة ناجحة تُحسب ذكرًا، حتى الحديقة في النهاية.",
+  "f2_t": "السبحة",
+  "f2_d": "لمسة واحدة لكل ذكر، مع اهتزاز لطيف وأهداف ٣٣ و٩٩ و١٠٠ وأكثر.",
+  "f3_t": "الأذكار",
+  "f3_d": "الصباح والمساء وبعد الصلاة وقبل النوم، كل ذكر بمصدره.",
+  "f4_t": "القرآن الكريم",
+  "f4_d": "المصحف كاملًا بالرسم العثماني مع الترجمة والتلاوة الصوتية.",
+  "f5_t": "الصلاة والقبلة",
+  "f5_d": "مواقيت الصلاة لمدينتك، وتنبيهات، وبوصلة القبلة.",
+  "f6_t": "قصص الأنبياء",
+  "f6_d": "١٥ قصة كاملة من آدم إلى النبي محمد ﷺ، فصلًا فصلًا مع المصادر.",
+  "f7_t": "إحصاءات خاصة",
+  "f7_d": "تقدّمك ومواظبتك، لا يراها أحد سواك.",
+  "f8_t": "ثلاث لغات",
+  "f8_d": "العربية والفرنسية والإنجليزية، مع اتجاه من اليمين إلى اليسار متقن.",
+  "d_title": "يومك مع ذكر",
+  "d_text": "مع الصلوات الخمس، يرافقك التطبيق دون أن يشغلك. المس صلاةً لترى.",
+  "fajr": "الفجر",
+  "fajr_w": "عند الفجر",
+  "fajr_d": "ابدأ يومك بأذكار الصباح، ثم أكمل قراءة القرآن من حيث توقفت.",
+  "fajr_c": [
+   "أذكار الصباح",
+   "متابعة القراءة"
+  ],
+  "dhuhr": "الظهر",
+  "dhuhr_w": "منتصف النهار",
+  "dhuhr_d": "تنبيه هادئ عند وقت الصلاة، ثم التسبيح: ٣٣ و٣٣ و٣٣ بلمسة بسيطة.",
+  "dhuhr_c": [
+   "التسبيح ٣٣ · ٣٣ · ٣٣",
+   "تنبيه الصلاة"
+  ],
+  "asr": "العصر",
+  "asr_w": "بعد الظهيرة",
+  "asr_d": "استراحة لقراءة فصل من قصة نبي بمصادره، أو لاختبار معلوماتك.",
+  "asr_c": [
+   "قصص الأنبياء",
+   "اختبارات موثّقة"
+  ],
+  "maghrib": "المغرب",
+  "maghrib_w": "عند الغروب",
+  "maghrib_d": "أذكار المساء، وذكر تفاعلي ثلاثي الأبعاد تختم به يومك في هدوء.",
+  "maghrib_c": [
+   "أذكار المساء",
+   "ذكر تفاعلي"
+  ],
+  "isha": "العشاء",
+  "isha_w": "في الليل",
+  "isha_d": "أذكار النوم، ونظرة على يومك: إحصاءات لا يراها أحد سواك.",
+  "isha_c": [
+   "أذكار النوم",
+   "إحصاءات خاصة"
+  ],
+  "src_title": "مصادر موثّقة",
+  "src": [
+   "نص القرآن من Tanzil، مدمج في التطبيق ويُقرأ دون اتصال.",
+   "لكل ذكر وحديث مرجعه: البخاري، مسلم، أبو داود، الترمذي…",
+   "قصص الأنبياء تميّز بين القرآن والحديث الصحيح وروايات أهل السير.",
+   "المحتوى الديني قيد المراجعة من مختص."
+  ],
+  "priv_title": "خصوصيتك",
+  "priv": [
+   "لا حساب، ولا إعلانات، ولا أدوات قياس.",
+   "عدّاداتك وإحصاءاتك تبقى على هاتفك.",
+   "يُستخدم الموقع التقريبي لمواقيت الصلاة والقبلة فقط، ويمكنك اختيار مدينة بدلًا منه.",
+   "لا ترتيب ولا مقارنة بالآخرين: الذكر بينك وبين الله."
+  ],
+  "priv_link": "اقرأ سياسة الخصوصية",
+  "cta_title": "حمّل تطبيق ذكر",
+  "cta_text": "مجاني، بالعربية والفرنسية والإنجليزية، لأندرويد وآيفون.",
+  "p_title": "سياسة الخصوصية",
+  "p_meta": "تطبيق ذكر · آخر تحديث: ٤ ديسمبر ٢٠٢٦",
+  "b1_t": "يبقى على هاتفك",
+  "b1": [
+   "العدّادات والجلسات والأهداف",
+   "العلامات والمفضلة وتقدّم القراءة",
+   "التفضيلات والمدينة والموقع التقريبي"
+  ],
+  "b2_t": "يمرّ عبر الإنترنت",
+  "b2": [
+   "ترجمات القرآن عند الطلب",
+   "التلاوات الصوتية عند الطلب",
+   "لا تُرسل أي بيانات شخصية"
+  ],
+  "b3_t": "غير موجود",
+  "b3": [
+   "حساب أو تسجيل",
+   "إعلانات أو تتبّع أو قياس",
+   "بيع البيانات أو مشاركتها"
+  ],
+  "contact_missing": "عنوان التواصل: يُستكمل قبل النشر.",
+  "s": [
+   [
+    "من نحن",
+    [
+     "تنطبق هذه السياسة على تطبيق <strong>ذكر</strong> (أندرويد وآي أو إس) وعلى هذا الموقع. صُمّم التطبيق ليعمل دون جمع بيانات شخصية، فلا يتلقى الناشر أي معلومات عنك ولا يحتفظ بها.",
+     "{contact}"
+    ]
+   ],
+   [
+    "البيانات المحفوظة على جهازك",
+    [
+     "ليعمل التطبيق، يحفظ <strong>في الذاكرة الخاصة بهاتفك فقط</strong>:",
+     [
+      "عدّادات الذكر والجلسات والأهداف والإحصاءات؛",
+      "العلامات والمفضلة وتقدّم قراءة القرآن والقصص المقروءة؛",
+      "تفضيلاتك: اللغة والمظهر وحجم الخط والمدينة أو الموقع وإعدادات التنبيهات."
+     ],
+     "لا تُرسل هذه البيانات أبدًا إلى الناشر ولا إلى أي طرف آخر."
+    ]
+   ],
+   [
+    "الموقع الجغرافي",
+    [
+     "إن أذنت بذلك، يقرأ التطبيق <strong>موقعك التقريبي</strong> مرة واحدة عند طلبك، لحساب مواقيت الصلاة واتجاه القبلة <strong>على الجهاز</strong>، ولا يُرسله أبدًا.",
+     "يمكنك رفض هذا الإذن واختيار مدينة من القائمة، ويمكنك سحبه في أي وقت من إعدادات هاتفك."
+    ]
+   ],
+   [
+    "الاتصال بالإنترنت",
+    [
+     "لا يتصل التطبيق بالإنترنت إلا لتنزيل <strong>ترجمات القرآن</strong> (<code>api.alquran.cloud</code>) و<strong>التلاوات الصوتية</strong> (<code>cdn.islamic.network</code>) عند طلبك، ثم تُحفظ على الجهاز.",
+     "كما في أي اتصال، تتلقى هذه الخدمات المعلومات التقنية اللازمة للنقل (عنوان IP ونوع الجهاز). لا يرسل التطبيق إليها أي معرّف أو بيانات عنك، ولهذه الخدمات قواعد خصوصية خاصة بها.",
+     "نص القرآن العربي (Tanzil) والأذكار والقصص والمشهد ثلاثي الأبعاد مدمجة في التطبيق وتعمل دون اتصال."
+    ]
+   ],
+   [
+    "التنبيهات والبوصلة والاهتزاز",
+    [
+     "تُجدول تنبيهات الصلاة <strong>محليًا</strong> على هاتفك، ويمكنك إيقافها من التطبيق أو من إعدادات النظام. وتستخدم البوصلة (القبلة) والاهتزاز مستشعرات الجهاز دون حفظ أو إرسال أي شيء."
+    ]
+   ],
+   [
+    "التصدير والمشاركة",
+    [
+     "تُنشئ ميزة «تصدير بياناتي» ملفًا على هاتفك وتفتح قائمة المشاركة في النظام. لا يُرسل شيء دون تصرّفك، وأنت من يقرّر هل يرسله ولمن."
+    ]
+   ],
+   [
+    "ما لا يفعله التطبيق",
+    [
+     [
+      "لا حساب ولا تسجيل؛",
+      "لا إعلانات؛",
+      "لا أدوات قياس ولا تتبّع ولا تقارير أعطال تُرسل إلى أطراف أخرى؛",
+      "لا بيع ولا تأجير ولا مشاركة للبيانات؛",
+      "لا ترتيب ولا مقارنة بين المستخدمين."
+     ]
+    ]
+   ],
+   [
+    "حقوقك وتحكّمك",
+    [
+     "بما أن بياناتك على جهازك فقط، فأنت تتحكّم فيها كاملة:",
+     [
+      "<strong>حسابي › الإعدادات › تصدير بياناتي</strong> للحصول على نسخة؛",
+      "<strong>حسابي › الإعدادات › حذف بياناتي</strong> لمسح كل شيء؛",
+      "وحذف التطبيق يمسح جميع بياناته أيضًا."
+     ],
+     "ولأن الناشر لا يحتفظ بأي بيانات عنك، فلا شيء لديه ليقدّمه أو يصحّحه أو يحذفه. ويمكنك مع ذلك التواصل معه لأي سؤال، واللجوء إلى هيئة حماية البيانات في بلدك."
+    ]
+   ],
+   [
+    "الأطفال",
+    [
+     "يمكن للجميع استخدام التطبيق، ولا يجمع أي بيانات شخصية، بما في ذلك من الأطفال."
+    ]
+   ],
+   [
+    "الأمان",
+    [
+     "تُحفظ البيانات في المساحة الخاصة بالتطبيق التي لا تصل إليها التطبيقات الأخرى. احمِ هاتفك برمز أو بصمة للحفاظ عليها."
+    ]
+   ],
+   [
+    "التعديلات",
+    [
+     "إن تغيّرت هذه السياسة، تُنشر النسخة الجديدة في هذه الصفحة مع تاريخ تحديثها، وأي تغيير يتضمّن جمع بيانات سيُعرض عليك في التطبيق قبل تطبيقه."
+    ]
+   ]
+  ]
+ }
+}
