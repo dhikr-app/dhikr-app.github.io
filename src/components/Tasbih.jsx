@@ -34,7 +34,7 @@ export function Tasbih() {
   };
   const reset = () => { clearTimeout(timer.current); setPhrase(0); setCount(0); };
 
-  const sub = done ? t.t_done : (lang === 'ar' ? t.t_src : `${PHRASES[phrase][1]} · ${t.t_src}`);
+  const sub = done ? t.t_done : (lang === 'ar' ? '' : PHRASES[phrase][1]);
 
   return (
     <>
